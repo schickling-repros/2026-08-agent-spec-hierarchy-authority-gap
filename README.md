@@ -31,4 +31,4 @@ REPRODUCED: a persona-spawn gate cannot distinguish a descendant from an unrelat
 
 ## Related issue
 
-To be added after filing.
+https://github.com/schickling/dotfiles/issues/1357
